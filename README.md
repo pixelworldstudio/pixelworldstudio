@@ -1,6 +1,12 @@
 ## Hi there 👋
-
-
+A professional Graphic Designer with12 years of experience. 
+Your Go-To Design Partner for High-Impact Visuals That Drive Results
+With over 12 years of experience and 10,000+ successful product launches, Pixel World Studio delivers strategic design solutions that sell. From logo creation to supplement and product label design, packaging, 3D mockups, and complete Amazon listing visuals—we help brands stand out in crowded markets.
+We also specialize in GRAPICH AND UI/UX design and full eCommerce experiences, tailored to convert and captivate.
+Choose between:
+- One-off design projects, or
+- Ongoing design support with flexible subscription plans starting at just 5 to $1000on
+- 
 **pixelworldstudio/pixelworldstudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
