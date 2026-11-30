@@ -198,8 +198,8 @@ Ongoing design support with flexible subscription options tailored to your busin
 Have a project in mind? Let's turn your ideas into impactful visual experiences.
 
 <a href="YOUR_WEBSITE">
-<img src="https://img.shields.io/badge/Official%20Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
+[<img src="https://img.shields.io/badge/Official%20Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>](https://www.facebook.com/photo/?fbid=1903824880240607&set=p.1903824880240607)
 <a href="YOUR_BEHANCE_LINK">
 <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" />
 </a>
